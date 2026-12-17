@@ -1,0 +1,31 @@
+# 1. Shopping Discount Eligibility
+#
+# Write a Python program to check whether a customer is eligible for a discount.
+#
+# Get the total shopping amount from the user.
+#
+# If the amount is greater than or equal to ₹2,000 and, display "Eligible for 20% discount".
+#
+# Otherwise, display "Not eligible for discount".
+amount=int(input("Enter the amount:"))
+if amount >=2000:
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+# 2. Student Exam Eligibility
+# Write a Python program to check whether a student is eligible to attend the final examination.
+#
+# Get the student's attendance percentage and internal marks.
+#
+# If attendance is greater than or equal to 75% and internal marks are greater than or equal to 40, display "Eligible for examination".
+#
+# Otherwise, display "Not eligible for examination".
+
+attendences= float(input("enter your attendences:"))
+internal_mark=int(input("enter your internal mark:"))
+
+if attendences>=75 and internal_mark>=40:
+    print("Eligible fro examination")
+else:
+    print("Not Eligible")
